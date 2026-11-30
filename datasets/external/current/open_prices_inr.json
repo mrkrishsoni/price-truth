@@ -3,12 +3,12 @@
   "query": {
     "currency": "INR",
     "size": 100,
-    "date__lte": "2026-11-24"
+    "date__lte": "2026-11-30"
   },
-  "fetched_at": "2026-11-24T12:44:00.217758+00:00",
+  "fetched_at": "2026-11-30T11:57:23.967520+00:00",
   "license": "ODbL-1.0",
   "complete_query": true,
-  "total_at_source": 533,
+  "total_at_source": 534,
   "observations": [
     {
       "id": 3210,
@@ -9070,6 +9070,23 @@
       "proof_id": 147232,
       "duplicate_of": null,
       "source_url": "https://prices.openfoodfacts.org/prices/367796"
+    },
+    {
+      "id": 370535,
+      "product_code": "8904335605102",
+      "product_name": "Protein Mini Coffee Crunch",
+      "price": 20.0,
+      "currency": "INR",
+      "date": "2026-11-29",
+      "price_per": null,
+      "price_is_discounted": false,
+      "price_without_discount": null,
+      "location_id": 8110,
+      "location_name": "Narayanpur Model Hospital",
+      "location_type": "amenity",
+      "proof_id": 148337,
+      "duplicate_of": null,
+      "source_url": "https://prices.openfoodfacts.org/prices/370535"
     }
   ]
 }
