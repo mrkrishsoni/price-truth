@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T11:57:23.967520+00:00",
+  "fetched_at": "2026-12-01T19:37:39.887009+00:00",
   "raw_observations": 534,
   "identified_barcodes": 486,
   "eligible_shop_observations": 372,
@@ -8,8 +8,8 @@
   "groups_with_at_least_40_dates": 0,
   "top_histories": [
     {
-      "barcode": "8901262153362",
-      "store": 7712,
+      "barcode": "8909106040175",
+      "store": 2754,
       "currency": "INR",
       "basis": "nan",
       "dates": 2
@@ -43,8 +43,8 @@
       "dates": 2
     },
     {
-      "barcode": "8901030795589",
-      "store": 2754,
+      "barcode": "8901262153362",
+      "store": 7712,
       "currency": "INR",
       "basis": "nan",
       "dates": 2
@@ -64,15 +64,15 @@
       "dates": 2
     },
     {
-      "barcode": "8902979050913",
-      "store": 7712,
+      "barcode": "6291100212606",
+      "store": 1738,
       "currency": "INR",
       "basis": "nan",
       "dates": 2
     },
     {
-      "barcode": "6291100212606",
-      "store": 1738,
+      "barcode": "8901030795589",
+      "store": 2754,
       "currency": "INR",
       "basis": "nan",
       "dates": 2

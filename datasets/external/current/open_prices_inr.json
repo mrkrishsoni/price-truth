@@ -3,9 +3,9 @@
   "query": {
     "currency": "INR",
     "size": 100,
-    "date__lte": "2026-11-30"
+    "date__lte": "2026-12-01"
   },
-  "fetched_at": "2026-11-30T11:57:23.967520+00:00",
+  "fetched_at": "2026-12-01T19:37:39.887009+00:00",
   "license": "ODbL-1.0",
   "complete_query": true,
   "total_at_source": 534,
@@ -608,7 +608,7 @@
     {
       "id": 59048,
       "product_code": "8904089929110",
-      "product_name": "Fresh Paneer",
+      "product_name": "Total Paneer",
       "price": 120.0,
       "currency": "INR",
       "date": "2024-12-14",
