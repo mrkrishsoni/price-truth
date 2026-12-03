@@ -1,6 +1,6 @@
 {
-  "snapshots": 27,
-  "unique_source_observations": 534,
-  "latest_retrieval": "2026-12-01T19:37:39.887009+00:00",
+  "snapshots": 28,
+  "unique_source_observations": 535,
+  "latest_retrieval": "2026-12-03T00:45:51.622343+00:00",
   "scope": "Latest source revision per observation ID; absent rows are not inferred deletions."
 }

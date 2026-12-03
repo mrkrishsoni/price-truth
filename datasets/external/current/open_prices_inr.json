@@ -3,12 +3,12 @@
   "query": {
     "currency": "INR",
     "size": 100,
-    "date__lte": "2026-12-01"
+    "date__lte": "2026-12-03"
   },
-  "fetched_at": "2026-12-01T19:37:39.887009+00:00",
+  "fetched_at": "2026-12-03T00:45:51.622343+00:00",
   "license": "ODbL-1.0",
   "complete_query": true,
-  "total_at_source": 534,
+  "total_at_source": 535,
   "observations": [
     {
       "id": 3210,
@@ -9087,6 +9087,23 @@
       "proof_id": 148337,
       "duplicate_of": null,
       "source_url": "https://prices.openfoodfacts.org/prices/370535"
+    },
+    {
+      "id": 371260,
+      "product_code": "8901058024425",
+      "product_name": "Maggie Double Masala Instant Noodles",
+      "price": 20.0,
+      "currency": "INR",
+      "date": "2026-12-02",
+      "price_per": null,
+      "price_is_discounted": false,
+      "price_without_discount": null,
+      "location_id": 7041,
+      "location_name": "Lake View Supermarket",
+      "location_type": "shop",
+      "proof_id": 148613,
+      "duplicate_of": null,
+      "source_url": "https://prices.openfoodfacts.org/prices/371260"
     }
   ]
 }
